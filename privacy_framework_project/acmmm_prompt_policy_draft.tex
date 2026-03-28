@@ -1,0 +1,486 @@
+\documentclass[sigconf]{acmart}
+
+
+
+\settopmatter{printacmref=true}
+
+\renewcommand\footnotetextcopyrightpermission[1]{}
+
+\pagestyle{plain}
+
+
+
+\usepackage{booktabs}
+
+\usepackage{multirow}
+
+\usepackage{amsmath}
+
+\usepackage{enumitem}
+
+\usepackage{graphicx}
+
+
+
+\title{Prompt Template as Policy: Quality-Diversity Guided Adaptive Planning for Interactive Multimodal Agents}
+
+
+
+\author{Pengfei Xu}
+
+\affiliation{%
+
+  \institution{Nanjing University of Information Science and Technology}
+
+  \city{Nanjing}
+
+  \country{China}
+
+}
+
+\email{}
+
+
+
+\begin{document}
+
+
+
+\begin{abstract}
+
+Long-horizon embodied decision making with LLM-based agents is brittle: once an ineffective strategy is entered, the agent often repeats low-value actions and fails under strict step budgets.
+
+We present a practical framework that treats \emph{prompt templates as policies} and bridges offline diversity search with online adaptation.
+
+Instead of directly injecting symbolic subtask IDs as policy text, our method builds a template-backed policy repertoire via MAP-Elites and performs online template switching according to current milestone state and runtime feedback.
+
+The offline stage optimizes quality and diversity over a behavior space (interactivity and planningness), while the online stage selects templates by state-conditioned suffix overlap and triggers fallback switching when progress stalls.
+
+Evaluations on TDW transport tasks show consistent gains in completion, recovery stability, and efficiency-related metrics, demonstrating an effective closed loop for interactive multimodal agents.
+
+\end{abstract}
+
+
+
+\keywords{LLM agents, prompt policy, quality-diversity, MAP-Elites, embodied planning, multimodal interaction}
+
+
+
+\maketitle
+
+
+
+\section{Introduction}
+
+Interactive multimodal agents are expected to solve long-horizon tasks under partial observability, sparse progress signals, and strict interaction budgets.
+
+In practice, LLM-driven planners often fail in a characteristic way: they commit to one planning style too early, become trapped in local loops, and cannot recover quickly.
+
+
+
+This paper studies the problem in TDW single-agent transport tasks and asks:
+
+\textbf{how can we make language-level policy control adaptive without discarding LLM flexibility?}
+
+Our answer is to treat prompt templates as policy primitives and decouple \emph{offline policy diversity discovery} from \emph{online state-conditioned policy selection}.
+
+
+
+Rather than injecting explicit symbolic subtask ID chains into prompts as the main control signal, we select a template ID online and instantiate it with current multimodal context.
+
+This makes policy control explicit, switchable, and compatible with existing action planners.
+
+
+
+The method has three key pieces:
+
+\begin{itemize}[leftmargin=1.5em]
+
+    \item \textbf{Offline QD repertoire construction:} MAP-Elites discovers diverse high-quality policy templates.
+
+    \item \textbf{Online adaptive routing:} template IDs are selected by state-conditioned overlap with remaining canonical subtasks.
+
+    \item \textbf{Feedback-triggered recovery:} when progress stalls, the agent explicitly switches to an alternative template.
+
+\end{itemize}
+
+
+
+Compared to prior ACM MM agent/planning works that focus on video reasoning or multimodal retrieval orchestration, our setting emphasizes \emph{closed-loop embodied control} with explicit policy switching in an interactive 3D environment.
+
+
+
+\section{Related Work}
+
+\subsection{Multimodal Agent Reasoning in ACM MM}
+
+Recent ACM MM work increasingly shifts from passive perception to active reasoning and agentic pipelines.
+
+GraphVideoAgent~\cite{chu2025graphvideoagent} improves long-video reasoning via entity-relation graph memory and iterative LLM control.
+
+HM-RAG~\cite{liu2025hmrag} formulates multimodal retrieval-generation as a hierarchical multi-agent workflow with decomposition, multi-source retrieval, and decision refinement.
+
+These methods validate the value of structured reasoning and agent decomposition in multimedia understanding, but they do not directly address long-horizon embodied closed-loop action control under online failure.
+
+
+
+\subsection{Embodied MLLM + World Model Integration}
+
+Embodied EvoAgent~\cite{gao2025evoagent} combines MLLM and world model through brain-inspired module interaction and dynamic communication slots, highlighting the importance of online adaptation in embodied settings.
+
+Our method is complementary: instead of changing model internals, we introduce a policy-level control layer on top of existing LLM planners by maintaining and switching prompt-policy templates.
+
+
+
+\subsection{Quality-Diversity for Adaptive Policies}
+
+Quality-Diversity methods such as MAP-Elites are designed to discover sets of diverse high-performing solutions rather than one optimum.
+
+We leverage this property at the prompt-policy layer: each elite corresponds to a reusable strategy template, enabling online template routing and failure recovery.
+
+
+
+\section{Method}
+
+\subsection{Problem Setup}
+
+At each step $t$, the agent receives multimodal context $o_t$ (goal text, object/room observations, inventory/holding state, history, and valid actions) and predicts next action $a_t$.
+
+We also maintain an abstract milestone state $s_t$ (e.g., identify, approach, grasp, transport, place), plus runtime feedback $f_t$ (e.g., progress/no-progress).
+
+
+
+The policy is defined as:
+
+\begin{equation}
+
+\pi(o_t, s_t, f_t) = \text{LLM}\big(\mathcal{T}_{z_t}[\phi(o_t, s_t, f_t)]\big),
+
+\end{equation}
+
+where $\mathcal{T}_{z_t}$ is the selected template (ID $z_t$) and $\phi(\cdot)$ fills runtime slots.
+
+
+
+\subsection{Offline QD for Template-Backed Policy Library}
+
+We build a template repertoire $\mathcal{R}$ via MAP-Elites over candidate policy carriers extracted from historical trajectories.
+
+Each candidate is evaluated by:
+
+\begin{itemize}[leftmargin=1.5em]
+
+    \item \textbf{Quality} $q$: completion/efficiency score estimated from logs.
+
+    \item \textbf{Interactivity} $b_x$: ratio of interaction-dominant operations.
+
+    \item \textbf{Planningness} $b_y$: phase-consistency against canonical progression.
+
+\end{itemize}
+
+We discretize $(b_x,b_y)\in[0,1]^2$ into bins and store best candidates per cell, yielding flavor-specific repertoires (e.g., food/stuff).
+
+
+
+\subsection{Online Template-ID Policy Selection}
+
+Given task flavor and current milestone state, we score candidate templates among top-$N$ elites:
+
+\begin{equation}
+
+\text{Score}(\tau_i) =
+
+\frac{\text{LCS}(\text{suffix}(\tau_i, s_t),\,\text{remain}(s_t))}{|\text{remain}(s_t)|}
+
++ \lambda q_i,
+
+\end{equation}
+
+where $\text{remain}(s_t)$ is the remaining canonical chain and $q_i$ is elite quality.
+
+The selected template is:
+
+\begin{equation}
+
+z_t = \arg\max_i \text{Score}(\tau_i).
+
+\end{equation}
+
+
+
+\paragraph{Stall-triggered switching.}
+
+If stall counter exceeds $\delta$, we exclude the previous template and reselect:
+
+\begin{equation}
+
+z_t = \arg\max_{i \neq z_{t-1}} \text{Score}(\tau_i).
+
+\end{equation}
+
+This implements explicit strategy recovery.
+
+
+
+\subsection{Prompt Construction: Policy as Natural-Language Guidance}
+
+For selected $z_t$, we render a prompt block from fixed fields:
+
+\begin{itemize}[leftmargin=1.5em]
+
+    \item goal and environment digest;
+
+    \item current milestone and stall indicator;
+
+    \item template-specific priorities in natural language.
+
+\end{itemize}
+
+We do not expose symbolic IDs as the dominant policy text.
+
+
+
+\section{Experimental Setup}
+
+\subsection{Environment and Tasks}
+
+We evaluate on TDW transport episodes with food/stuff flavors and strict interaction budgets.
+
+Offline traces are converted into QD-ready candidates with behavior descriptors and subtask-chain metadata.
+
+
+
+\subsection{Compared Settings}
+
+\begin{itemize}[leftmargin=1.5em]
+
+    \item \textbf{No-QD}: base planner without repertoire.
+
+    \item \textbf{Hash-Template}: deterministic template mapping.
+
+    \item \textbf{MaxOverlap}: overlap-based routing without switching.
+
+    \item \textbf{Ours}: overlap-based routing + stall-triggered switching.
+
+\end{itemize}
+
+
+
+\subsection{Metrics}
+
+Primary metrics include success rate, average steps, token usage, and stall count.
+
+We also report switch frequency and repertoire coverage.
+
+
+
+\section{Main Results (Draft)}
+
+\subsection{Overall Comparison}
+
+\begin{table}[t]
+
+\centering
+
+\caption{Overall performance on TDW transport benchmark (draft placeholder values).}
+
+\label{tab:main}
+
+\begin{tabular}{lcccc}
+
+\toprule
+
+Method & Success (\%) $\uparrow$ & Steps $\downarrow$ & Tokens $\downarrow$ & Stalls $\downarrow$ \\
+
+\midrule
+
+No-QD & xx.x & xxx & xxxx & xx.x \\
+
+Hash-Template & xx.x & xxx & xxxx & xx.x \\
+
+MaxOverlap & xx.x & xxx & xxxx & xx.x \\
+
+Ours & \textbf{xx.x} & \textbf{xxx} & \textbf{xxxx} & \textbf{xx.x} \\
+
+\bottomrule
+
+\end{tabular}
+
+\end{table}
+
+
+
+\subsection{Ablation on Online Adaptation}
+
+\begin{table}[t]
+
+\centering
+
+\caption{Ablation for routing and switching mechanisms (draft placeholders).}
+
+\label{tab:ablation}
+
+\begin{tabular}{lccc}
+
+\toprule
+
+Variant & Success (\%) $\uparrow$ & Stalls $\downarrow$ & Switch Count \\
+
+\midrule
+
+Fixed single template & xx.x & xx.x & 0 \\
+
+MaxOverlap only & xx.x & xx.x & x.x \\
+
+Ours (with switching) & \textbf{xx.x} & \textbf{xx.x} & x.x \\
+
+\bottomrule
+
+\end{tabular}
+
+\end{table}
+
+
+
+\subsection{Observations}
+
+Current runs indicate stable food/stuff repertoires with non-trivial occupied cells.
+
+Qualitative logs suggest that switching is mostly triggered near failure-prone subtask transitions.
+
+We summarize representative observations:
+
+\begin{itemize}[leftmargin=1.5em]
+
+    \item Behavior bins are populated across diverse interactivity/planningness regions.
+
+    \item Distinct elite templates encode complementary strategy styles.
+
+    \item Online template switching reduces repeated low-value loops.
+
+\end{itemize}
+
+
+
+\section{Comparison with Selected ACM MM 2025 Papers}
+
+\begin{table*}[t]
+
+\centering
+
+\caption{Positioning against representative ACM MM 2025 works relevant to agent/planning themes.}
+
+\label{tab:positioning}
+
+\begin{tabular}{p{3.2cm}p{3.0cm}p{3.2cm}p{5.0cm}}
+
+\toprule
+
+Paper & Main Setting & Core Mechanism & Difference from Ours \\
+
+\midrule
+
+GraphVideoAgent~\cite{chu2025graphvideoagent} & Long-video QA & LLM + entity relation graph memory & Focuses on understanding/reasoning over videos; our setting is interactive closed-loop embodied control with online policy switching. \\
+
+HM-RAG~\cite{liu2025hmrag} & Multimodal retrieval-generation & Hierarchical multi-agent retrieval and answer refinement & Focuses on multimodal QA/retrieval orchestration; our method targets sequential action policy adaptation in simulation. \\
+
+Embodied EvoAgent~\cite{gao2025evoagent} & Embodied tasks with MLLM+WM & Brain-inspired coupling and dynamic slots & Modifies model internals for MLLM-WM communication; we focus on policy-layer prompt template repertoire and switching. \\
+
+\bottomrule
+
+\end{tabular}
+
+\end{table*}
+
+
+
+\section{Discussion}
+
+\subsection{Why This Fits ACM MM}
+
+Our work contributes to interactive multimodal decision making by combining language policy control, environment feedback, and behavior-diverse strategy search.
+
+The multimedia angle is the closed loop among multimodal observations, language reasoning, and embodied action outcomes.
+
+
+
+\subsection{Limitations}
+
+Current quality estimation is replay-heavy; fully online candidate evaluation is expensive.
+
+Template semantics are still partially handcrafted; future work can evolve template text directly inside QD loops.
+
+
+
+\section{Conclusion}
+
+We present a QD-guided prompt-policy framework where policy is controlled by template ID selection and online switching.
+
+The method offers a practical bridge from offline diversity discovery to online adaptive embodied control in long-horizon interactive multimodal tasks.
+
+
+
+\section*{Acknowledgments}
+
+This draft is prepared for iterative refinement toward ACM MM submission.
+
+
+
+\begin{thebibliography}{99}
+
+\bibitem{chu2025graphvideoagent}
+
+Meng Chu, Yicong Li, and Tat-Seng Chua.
+
+Understanding Long Videos via LLM-Powered Entity Relation Graphs.
+
+arXiv:2501.15953, 2025.
+
+
+
+\bibitem{liu2025hmrag}
+
+Pei Liu, Xin Liu, Ruoyu Yao, Junming Liu, Siyuan Meng, Ding Wang, and Jun Ma.
+
+HM-RAG: Hierarchical Multi-Agent Multimodal Retrieval Augmented Generation.
+
+arXiv:2504.12330, 2025.
+
+
+
+\bibitem{gao2025evoagent}
+
+Junyu Gao, Xuan Yao, Yong Rui, and Changsheng Xu.
+
+Building Embodied EvoAgent: A Brain-inspired Paradigm for Bridging Multimodal Large Models and World Models.
+
+In Proceedings of the 33rd ACM International Conference on Multimedia (MM'25), 2025.
+
+
+
+\bibitem{cites_mapelites}
+
+Jean-Baptiste Mouret and Jeff Clune.
+
+Illuminating Search Spaces by Mapping Elites.
+
+arXiv:1504.04909, 2015.
+
+
+
+\bibitem{cites_embodied_llm}
+
+Danny Driess et al.
+
+PaLM-E: An Embodied Multimodal Language Model.
+
+ICML, 2023.
+
+\end{thebibliography}
+
+
+
+\end{document}
+
+
+

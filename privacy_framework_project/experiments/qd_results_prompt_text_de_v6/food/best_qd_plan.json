@@ -1,0 +1,62 @@
+{
+  "quality": 0.4182503976103692,
+  "plan": [
+    "你是TDW搬运智能体。目标是完成运输任务，不要输出解释，只输出下一步动作。",
+    "请基于当前观测先判断是否卡住，再决定导航、交互或纠错动作。",
+    "如果出现连续停滞，优先尝试可推进任务的交互动作，避免无效往返。",
+    "先确认目标食物，再导航并抓取，然后运输到目标位置放置。"
+  ],
+  "behavior": [
+    1.0,
+    1.0
+  ],
+  "info": {
+    "replay_steps": 395.875,
+    "replay_tokens": 71656.625,
+    "replay_time": 35.85413965678215,
+    "replay_completion": 0.4625000000000001,
+    "plan_length": 5,
+    "diversity_score": 1.0,
+    "success_score": 0.4625000000000001,
+    "efficiency_score": 0.31500132536789727,
+    "match_info": {
+      "matched": 8,
+      "top_similarity": 1.0,
+      "examples": [
+        {
+          "task_signature": "pf_ep0",
+          "sim": 1.0,
+          "completion": 0.6
+        },
+        {
+          "task_signature": "pf_ep11",
+          "sim": 1.0,
+          "completion": 0.5
+        },
+        {
+          "task_signature": "pf_ep1",
+          "sim": 1.0,
+          "completion": 0.5
+        }
+      ]
+    },
+    "interactivity": 0.4,
+    "planning": 1.0,
+    "prompt_template_text": "你是TDW搬运智能体。目标是完成运输任务，不要输出解释，只输出下一步动作。\n请基于当前观测先判断是否卡住，再决定导航、交互或纠错动作。\n如果出现连续停滞，优先尝试可推进任务的交互动作，避免无效往返。\n先确认目标食物，再导航并抓取，然后运输到目标位置放置。",
+    "genome_mode": "prompt_text",
+    "inferred_plan_ids": [
+      "f1",
+      "f2",
+      "f3",
+      "f4",
+      "f5"
+    ]
+  },
+  "prompt_template_text": "你是TDW搬运智能体。目标是完成运输任务，不要输出解释，只输出下一步动作。\n请基于当前观测先判断是否卡住，再决定导航、交互或纠错动作。\n如果出现连续停滞，优先尝试可推进任务的交互动作，避免无效往返。\n先确认目标食物，再导航并抓取，然后运输到目标位置放置。",
+  "baseline_stats": {
+    "avg_steps": 397.375,
+    "avg_tokens": 69589.6875,
+    "avg_time": 31.213807327643035,
+    "success_rate": 0.75
+  }
+}

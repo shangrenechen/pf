@@ -1,0 +1,81 @@
+{
+  "behavior_bins": [
+    5,
+    5,
+    5,
+    3
+  ],
+  "behavior_ranges": [
+    [
+      0.5,
+      2.0
+    ],
+    [
+      0.5,
+      2.0
+    ],
+    [
+      0.5,
+      2.0
+    ],
+    [
+      0.0,
+      1.0
+    ]
+  ],
+  "repertoire": [
+    {
+      "bin": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "plan": [
+        "s1",
+        "s2",
+        "s3",
+        "s5",
+        "s6"
+      ],
+      "quality": 0.3251489233176359,
+      "behavior": [
+        0.9995660798413094,
+        0.9905580683622885,
+        1.0821063465879268,
+        1.0
+      ],
+      "info": {
+        "replay_steps": 403.1250000000001,
+        "replay_tokens": 82082.00000000001,
+        "replay_time": 27.370164830952888,
+        "replay_completion": 0.32500000000000007,
+        "plan_length": 5,
+        "diversity_score": 1.0,
+        "success_score": 0.32500000000000007,
+        "efficiency_score": 0.32549641105878613,
+        "match_info": {
+          "matched": 8,
+          "top_similarity": 0.8333333333333334,
+          "examples": [
+            {
+              "task_signature": "pf_ep17",
+              "sim": 0.8333333333333334,
+              "completion": 0.4
+            },
+            {
+              "task_signature": "pf_ep18",
+              "sim": 0.8333333333333334,
+              "completion": 0.2
+            },
+            {
+              "task_signature": "pf_ep21",
+              "sim": 0.8333333333333334,
+              "completion": 0.3
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

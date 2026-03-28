@@ -1,0 +1,53 @@
+{
+  "quality": 0.3624946406504018,
+  "plan": [
+    "f2",
+    "f1",
+    "f3",
+    "f4",
+    "f5"
+  ],
+  "behavior": [
+    1.0405880088538157,
+    1.060074409949338,
+    1.1872019188890897,
+    1.0
+  ],
+  "info": {
+    "replay_steps": 415.875,
+    "replay_tokens": 79182.62500000001,
+    "replay_time": 34.35374533754588,
+    "replay_completion": 0.3875000000000001,
+    "plan_length": 5,
+    "diversity_score": 1.0,
+    "success_score": 0.3875000000000001,
+    "efficiency_score": 0.30414880216800594,
+    "match_info": {
+      "matched": 8,
+      "top_similarity": 0.8,
+      "examples": [
+        {
+          "task_signature": "pf_ep0",
+          "sim": 0.8,
+          "completion": 0.6
+        },
+        {
+          "task_signature": "pf_ep11",
+          "sim": 0.8,
+          "completion": 0.5
+        },
+        {
+          "task_signature": "pf_ep17",
+          "sim": 0.8,
+          "completion": 0.4
+        }
+      ]
+    }
+  },
+  "baseline_stats": {
+    "avg_steps": 399.65384615384613,
+    "avg_tokens": 74695.34615384616,
+    "avg_time": 28.936733331506066,
+    "success_rate": 0.0
+  }
+}

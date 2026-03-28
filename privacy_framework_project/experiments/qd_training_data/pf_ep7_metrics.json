@@ -1,0 +1,12 @@
+{
+  "episode": 7,
+  "total_steps": 376,
+  "total_tokens": 52446,
+  "total_time": 11.687989263296128,
+  "completion_rate": 0.3,
+  "avg_finish_rate": 0.3,
+  "success": false,
+  "episodes_count": 1,
+  "task_description": "Episode 7 - Transport task (pf)",
+  "task_flavor": "food"
+}

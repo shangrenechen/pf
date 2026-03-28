@@ -1,0 +1,12 @@
+{
+  "episode": 18,
+  "total_steps": 411,
+  "total_tokens": 73232,
+  "total_time": 32.963335097074506,
+  "completion_rate": 0.2,
+  "avg_finish_rate": 0.2,
+  "success": false,
+  "episodes_count": 1,
+  "task_description": "Episode 18 - Transport task (pf)",
+  "task_flavor": "stuff"
+}

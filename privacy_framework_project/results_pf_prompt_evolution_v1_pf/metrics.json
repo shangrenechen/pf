@@ -1,0 +1,24 @@
+{
+  "metrics": {
+    "TR": 20.0,
+    "MD": 388.0,
+    "TC_K": 91.256,
+    "IT_s": 359.44521927833557,
+    "total_steps": 388,
+    "total_tokens": 91256,
+    "total_time": 31802.70866036415,
+    "episodes_count": 1
+  },
+  "episode_results": [
+    {
+      "episode": 5,
+      "finish": 2,
+      "total": 10,
+      "completion_rate": 0.2,
+      "steps": 388,
+      "episode_time": 31798.310624599457,
+      "tokens": 91256
+    }
+  ],
+  "timestamp": 1774470958.7831333
+}

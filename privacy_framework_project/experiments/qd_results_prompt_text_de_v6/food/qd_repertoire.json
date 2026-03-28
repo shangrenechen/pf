@@ -1,0 +1,615 @@
+{
+  "behavior_bins": [
+    10,
+    10
+  ],
+  "behavior_ranges": [
+    [
+      0.0,
+      1.0
+    ],
+    [
+      0.0,
+      1.0
+    ]
+  ],
+  "repertoire": [
+    {
+      "bin": [
+        9,
+        9
+      ],
+      "plan": [
+        "你是TDW搬运智能体。目标是完成运输任务，不要输出解释，只输出下一步动作。",
+        "请基于当前观测先判断是否卡住，再决定导航、交互或纠错动作。",
+        "如果出现连续停滞，优先尝试可推进任务的交互动作，避免无效往返。",
+        "先确认目标食物，再导航并抓取，然后运输到目标位置放置。"
+      ],
+      "quality": 0.4182503976103692,
+      "behavior": [
+        1.0,
+        1.0
+      ],
+      "info": {
+        "replay_steps": 395.875,
+        "replay_tokens": 71656.625,
+        "replay_time": 35.85413965678215,
+        "replay_completion": 0.4625000000000001,
+        "plan_length": 5,
+        "diversity_score": 1.0,
+        "success_score": 0.4625000000000001,
+        "efficiency_score": 0.31500132536789727,
+        "match_info": {
+          "matched": 8,
+          "top_similarity": 1.0,
+          "examples": [
+            {
+              "task_signature": "pf_ep0",
+              "sim": 1.0,
+              "completion": 0.6
+            },
+            {
+              "task_signature": "pf_ep11",
+              "sim": 1.0,
+              "completion": 0.5
+            },
+            {
+              "task_signature": "pf_ep1",
+              "sim": 1.0,
+              "completion": 0.5
+            }
+          ]
+        },
+        "interactivity": 0.4,
+        "planning": 1.0,
+        "prompt_template_text": "你是TDW搬运智能体。目标是完成运输任务，不要输出解释，只输出下一步动作。\n请基于当前观测先判断是否卡住，再决定导航、交互或纠错动作。\n如果出现连续停滞，优先尝试可推进任务的交互动作，避免无效往返。\n先确认目标食物，再导航并抓取，然后运输到目标位置放置。",
+        "genome_mode": "prompt_text",
+        "inferred_plan_ids": [
+          "f1",
+          "f2",
+          "f3",
+          "f4",
+          "f5"
+        ]
+      }
+    },
+    {
+      "bin": [
+        7,
+        6
+      ],
+      "plan": [
+        "你是TDW搬运智能体。目标是完成运输任务，不要输出解释，只输出下一步动作。",
+        "请基于当前观测先判断是否卡住，再决定导航、交互或纠错动作。",
+        "如果出现连续停滞，优先尝试可推进任务的交互动作，避免无效往返。",
+        "每一步先检查目标约束，再选最短可执行动作，保持计划连贯。"
+      ],
+      "quality": 0.41825039761036914,
+      "behavior": [
+        0.75,
+        0.6
+      ],
+      "info": {
+        "replay_steps": 395.875,
+        "replay_tokens": 71656.62500000001,
+        "replay_time": 35.85413965678215,
+        "replay_completion": 0.46249999999999997,
+        "plan_length": 3,
+        "diversity_score": 1.0,
+        "success_score": 0.46249999999999997,
+        "efficiency_score": 0.31500132536789727,
+        "match_info": {
+          "matched": 8,
+          "top_similarity": 0.6,
+          "examples": [
+            {
+              "task_signature": "pf_ep0",
+              "sim": 0.6,
+              "completion": 0.6
+            },
+            {
+              "task_signature": "pf_ep11",
+              "sim": 0.6,
+              "completion": 0.5
+            },
+            {
+              "task_signature": "pf_ep1",
+              "sim": 0.6,
+              "completion": 0.5
+            }
+          ]
+        },
+        "interactivity": 0.0,
+        "planning": 0.6,
+        "prompt_template_text": "你是TDW搬运智能体。目标是完成运输任务，不要输出解释，只输出下一步动作。\n请基于当前观测先判断是否卡住，再决定导航、交互或纠错动作。\n如果出现连续停滞，优先尝试可推进任务的交互动作，避免无效往返。\n每一步先检查目标约束，再选最短可执行动作，保持计划连贯。",
+        "genome_mode": "prompt_text",
+        "inferred_plan_ids": [
+          "f1",
+          "f2",
+          "f4"
+        ]
+      }
+    },
+    {
+      "bin": [
+        0,
+        9
+      ],
+      "plan": [
+        "你是TDW搬运智能体。根据当前状态输出下一步动作。",
+        "优先保持计划连贯，并在停滞时快速切换纠错策略。",
+        "参考历史高完成率策略片段（仅作风格引导）：f1, f2, f3, f4, f5"
+      ],
+      "quality": 0.4182503976103692,
+      "behavior": [
+        0.0,
+        1.0
+      ],
+      "info": {
+        "replay_steps": 395.875,
+        "replay_tokens": 71656.625,
+        "replay_time": 35.85413965678215,
+        "replay_completion": 0.4625000000000001,
+        "plan_length": 5,
+        "diversity_score": 1.0,
+        "success_score": 0.4625000000000001,
+        "efficiency_score": 0.31500132536789727,
+        "match_info": {
+          "matched": 8,
+          "top_similarity": 1.0,
+          "examples": [
+            {
+              "task_signature": "pf_ep0",
+              "sim": 1.0,
+              "completion": 0.6
+            },
+            {
+              "task_signature": "pf_ep11",
+              "sim": 1.0,
+              "completion": 0.5
+            },
+            {
+              "task_signature": "pf_ep1",
+              "sim": 1.0,
+              "completion": 0.5
+            }
+          ]
+        },
+        "interactivity": 0.4,
+        "planning": 1.0,
+        "prompt_template_text": "你是TDW搬运智能体。根据当前状态输出下一步动作。\n优先保持计划连贯，并在停滞时快速切换纠错策略。\n参考历史高完成率策略片段（仅作风格引导）：f1, f2, f3, f4, f5",
+        "genome_mode": "prompt_text",
+        "inferred_plan_ids": [
+          "f1",
+          "f2",
+          "f3",
+          "f4",
+          "f5"
+        ]
+      }
+    },
+    {
+      "bin": [
+        4,
+        6
+      ],
+      "plan": [
+        "PromptB和PromptC句子完全相同，无差异。",
+        "输出空列表。",
+        "随机突变（空列表，无变异）。",
+        "用PromptA作为基础，没有需替换的部分。",
+        "你是TDW搬运智能体。目标是完成运输任务，不要输出解释，只输出下一步动作。",
+        "请基于当前观测先判断是否卡住，再决定导航、交互或纠错动作。",
+        "如果出现连续停滞，优先尝试可推进任务的交互动作，避免无效往返。"
+      ],
+      "quality": 0.41825039761036914,
+      "behavior": [
+        0.42857142857142855,
+        0.6
+      ],
+      "info": {
+        "replay_steps": 395.875,
+        "replay_tokens": 71656.62500000001,
+        "replay_time": 35.85413965678215,
+        "replay_completion": 0.46249999999999997,
+        "plan_length": 3,
+        "diversity_score": 1.0,
+        "success_score": 0.46249999999999997,
+        "efficiency_score": 0.31500132536789727,
+        "match_info": {
+          "matched": 8,
+          "top_similarity": 0.6,
+          "examples": [
+            {
+              "task_signature": "pf_ep0",
+              "sim": 0.6,
+              "completion": 0.6
+            },
+            {
+              "task_signature": "pf_ep11",
+              "sim": 0.6,
+              "completion": 0.5
+            },
+            {
+              "task_signature": "pf_ep1",
+              "sim": 0.6,
+              "completion": 0.5
+            }
+          ]
+        },
+        "interactivity": 0.0,
+        "planning": 0.6,
+        "prompt_template_text": "PromptB和PromptC句子完全相同，无差异。\n输出空列表。\n随机突变（空列表，无变异）。\n用PromptA作为基础，没有需替换的部分。\n你是TDW搬运智能体。目标是完成运输任务，不要输出解释，只输出下一步动作。\n请基于当前观测先判断是否卡住，再决定导航、交互或纠错动作。\n如果出现连续停滞，优先尝试可推进任务的交互动作，避免无效往返。",
+        "genome_mode": "prompt_text",
+        "inferred_plan_ids": [
+          "f1",
+          "f2",
+          "f4"
+        ]
+      }
+    },
+    {
+      "bin": [
+        5,
+        9
+      ],
+      "plan": [
+        "PromptB和PromptC不同的部分（PromptB独有）：",
+        "先确认目标食物，再导航并抓取，然后运输到目标位置放置。",
+        "对不同句子进行表达变异：",
+        "请优先识别需要搬运的物品，并依次执行导航、抓取和运输到指定位置的放置操作。",
+        "将变异后的不同句子替换进PromptA，生成中间组合：",
+        "你是TDW搬运智能体。目标是完成运输任务，不要输出解释，只输出下一步动作。",
+        "请基于当前观测先判断是否卡住，再决定导航、交互或纠错动作。"
+      ],
+      "quality": 0.4182503976103692,
+      "behavior": [
+        0.5714285714285714,
+        1.0
+      ],
+      "info": {
+        "replay_steps": 395.875,
+        "replay_tokens": 71656.625,
+        "replay_time": 35.85413965678215,
+        "replay_completion": 0.4625000000000001,
+        "plan_length": 5,
+        "diversity_score": 1.0,
+        "success_score": 0.4625000000000001,
+        "efficiency_score": 0.31500132536789727,
+        "match_info": {
+          "matched": 8,
+          "top_similarity": 1.0,
+          "examples": [
+            {
+              "task_signature": "pf_ep0",
+              "sim": 1.0,
+              "completion": 0.6
+            },
+            {
+              "task_signature": "pf_ep11",
+              "sim": 1.0,
+              "completion": 0.5
+            },
+            {
+              "task_signature": "pf_ep1",
+              "sim": 1.0,
+              "completion": 0.5
+            }
+          ]
+        },
+        "interactivity": 0.4,
+        "planning": 1.0,
+        "prompt_template_text": "PromptB和PromptC不同的部分（PromptB独有）：\n先确认目标食物，再导航并抓取，然后运输到目标位置放置。\n对不同句子进行表达变异：\n请优先识别需要搬运的物品，并依次执行导航、抓取和运输到指定位置的放置操作。\n将变异后的不同句子替换进PromptA，生成中间组合：\n你是TDW搬运智能体。目标是完成运输任务，不要输出解释，只输出下一步动作。\n请基于当前观测先判断是否卡住，再决定导航、交互或纠错动作。",
+        "genome_mode": "prompt_text",
+        "inferred_plan_ids": [
+          "f1",
+          "f2",
+          "f3",
+          "f4",
+          "f5"
+        ]
+      }
+    },
+    {
+      "bin": [
+        1,
+        9
+      ],
+      "plan": [
+        "Identify the different parts between PromptB and PromptC.",
+        "根据当前状态输出下一步动作。",
+        "优先保持计划连贯，并在停滞时快速切换纠错策略。",
+        "参考历史高完成率策略片段（仅作风格引导）：f1, f2, f3, f4, f5",
+        "Randomly mutate the different parts from Step 1.",
+        "基于实时状态信息，生成下一个操作指令。",
+        "保持方案流畅，在遇到阻碍时迅速调整解决方式。"
+      ],
+      "quality": 0.4182503976103692,
+      "behavior": [
+        0.14285714285714285,
+        1.0
+      ],
+      "info": {
+        "replay_steps": 395.875,
+        "replay_tokens": 71656.625,
+        "replay_time": 35.85413965678215,
+        "replay_completion": 0.4625000000000001,
+        "plan_length": 5,
+        "diversity_score": 1.0,
+        "success_score": 0.4625000000000001,
+        "efficiency_score": 0.31500132536789727,
+        "match_info": {
+          "matched": 8,
+          "top_similarity": 1.0,
+          "examples": [
+            {
+              "task_signature": "pf_ep0",
+              "sim": 1.0,
+              "completion": 0.6
+            },
+            {
+              "task_signature": "pf_ep11",
+              "sim": 1.0,
+              "completion": 0.5
+            },
+            {
+              "task_signature": "pf_ep1",
+              "sim": 1.0,
+              "completion": 0.5
+            }
+          ]
+        },
+        "interactivity": 0.4,
+        "planning": 1.0,
+        "prompt_template_text": "Identify the different parts between PromptB and PromptC.\n根据当前状态输出下一步动作。\n优先保持计划连贯，并在停滞时快速切换纠错策略。\n参考历史高完成率策略片段（仅作风格引导）：f1, f2, f3, f4, f5\nRandomly mutate the different parts from Step 1.\n基于实时状态信息，生成下一个操作指令。\n保持方案流畅，在遇到阻碍时迅速调整解决方式。",
+        "genome_mode": "prompt_text",
+        "inferred_plan_ids": [
+          "f1",
+          "f2",
+          "f3",
+          "f4",
+          "f5"
+        ]
+      }
+    },
+    {
+      "bin": [
+        2,
+        9
+      ],
+      "plan": [
+        "PromptB和PromptC的不同句子（PromptB独有）：",
+        "先确认目标食物，再导航并抓取，然后运输到目标位置放置。",
+        "表达变异：",
+        "请优先识别需要搬运的物品，并依次执行导航、抓取和运输到指定位置的放置操作。",
+        "将变异后的不同句子替换进PromptA，生成中间组合：",
+        "你是TDW搬运智能体。根据当前状态输出下一步动作。",
+        "优先保持计划连贯，并在停滞时快速切换纠错策略。"
+      ],
+      "quality": 0.4182503976103692,
+      "behavior": [
+        0.2857142857142857,
+        1.0
+      ],
+      "info": {
+        "replay_steps": 395.875,
+        "replay_tokens": 71656.625,
+        "replay_time": 35.85413965678215,
+        "replay_completion": 0.4625000000000001,
+        "plan_length": 5,
+        "diversity_score": 1.0,
+        "success_score": 0.4625000000000001,
+        "efficiency_score": 0.31500132536789727,
+        "match_info": {
+          "matched": 8,
+          "top_similarity": 1.0,
+          "examples": [
+            {
+              "task_signature": "pf_ep0",
+              "sim": 1.0,
+              "completion": 0.6
+            },
+            {
+              "task_signature": "pf_ep11",
+              "sim": 1.0,
+              "completion": 0.5
+            },
+            {
+              "task_signature": "pf_ep1",
+              "sim": 1.0,
+              "completion": 0.5
+            }
+          ]
+        },
+        "interactivity": 0.4,
+        "planning": 1.0,
+        "prompt_template_text": "PromptB和PromptC的不同句子（PromptB独有）：\n先确认目标食物，再导航并抓取，然后运输到目标位置放置。\n表达变异：\n请优先识别需要搬运的物品，并依次执行导航、抓取和运输到指定位置的放置操作。\n将变异后的不同句子替换进PromptA，生成中间组合：\n你是TDW搬运智能体。根据当前状态输出下一步动作。\n优先保持计划连贯，并在停滞时快速切换纠错策略。",
+        "genome_mode": "prompt_text",
+        "inferred_plan_ids": [
+          "f1",
+          "f2",
+          "f3",
+          "f4",
+          "f5"
+        ]
+      }
+    },
+    {
+      "bin": [
+        2,
+        6
+      ],
+      "plan": [
+        "Step 1: Identify the different parts between PromptB and PromptC.",
+        "输出空列表。",
+        "Step 2: Randomly mutate the different parts from Step 1.",
+        "随机突变（空列表，无变异）。",
+        "Step 3: Combine the mutated different parts with PromptA, selectively replacing them into PromptA.",
+        "你是TDW搬运智能体。目标是完成运输任务，不要输出解释，只输出下一步动作。",
+        "请基于当前观测先判断是否卡住，再决定导航、交互或纠错动作。"
+      ],
+      "quality": 0.41825039761036914,
+      "behavior": [
+        0.2857142857142857,
+        0.6
+      ],
+      "info": {
+        "replay_steps": 395.875,
+        "replay_tokens": 71656.62500000001,
+        "replay_time": 35.85413965678215,
+        "replay_completion": 0.46249999999999997,
+        "plan_length": 3,
+        "diversity_score": 1.0,
+        "success_score": 0.46249999999999997,
+        "efficiency_score": 0.31500132536789727,
+        "match_info": {
+          "matched": 8,
+          "top_similarity": 0.6,
+          "examples": [
+            {
+              "task_signature": "pf_ep0",
+              "sim": 0.6,
+              "completion": 0.6
+            },
+            {
+              "task_signature": "pf_ep11",
+              "sim": 0.6,
+              "completion": 0.5
+            },
+            {
+              "task_signature": "pf_ep1",
+              "sim": 0.6,
+              "completion": 0.5
+            }
+          ]
+        },
+        "interactivity": 0.0,
+        "planning": 0.6,
+        "prompt_template_text": "Step 1: Identify the different parts between PromptB and PromptC.\n输出空列表。\nStep 2: Randomly mutate the different parts from Step 1.\n随机突变（空列表，无变异）。\nStep 3: Combine the mutated different parts with PromptA, selectively replacing them into PromptA.\n你是TDW搬运智能体。目标是完成运输任务，不要输出解释，只输出下一步动作。\n请基于当前观测先判断是否卡住，再决定导航、交互或纠错动作。",
+        "genome_mode": "prompt_text",
+        "inferred_plan_ids": [
+          "f1",
+          "f2",
+          "f4"
+        ]
+      }
+    },
+    {
+      "bin": [
+        1,
+        4
+      ],
+      "plan": [
+        "Identify the different parts between PromptB and PromptC.",
+        "输出空列表。",
+        "Randomly mutate the different parts from Step 1.",
+        "随机突变（空列表，无变异）。",
+        "Combine the mutated different parts with PromptA, selectively replacing them into PromptA.",
+        "用PromptA作为基础，没有需替换的部分。",
+        "你是TDW搬运智能体。目标是完成运输任务，不要输出解释，只输出下一步动作。"
+      ],
+      "quality": 0.41825039761036914,
+      "behavior": [
+        0.14285714285714285,
+        0.4
+      ],
+      "info": {
+        "replay_steps": 395.8750000000001,
+        "replay_tokens": 71656.62500000001,
+        "replay_time": 35.85413965678215,
+        "replay_completion": 0.4625,
+        "plan_length": 2,
+        "diversity_score": 1.0,
+        "success_score": 0.4625,
+        "efficiency_score": 0.31500132536789716,
+        "match_info": {
+          "matched": 8,
+          "top_similarity": 0.4,
+          "examples": [
+            {
+              "task_signature": "pf_ep0",
+              "sim": 0.4,
+              "completion": 0.6
+            },
+            {
+              "task_signature": "pf_ep11",
+              "sim": 0.4,
+              "completion": 0.5
+            },
+            {
+              "task_signature": "pf_ep1",
+              "sim": 0.4,
+              "completion": 0.5
+            }
+          ]
+        },
+        "interactivity": 0.0,
+        "planning": 0.4,
+        "prompt_template_text": "Identify the different parts between PromptB and PromptC.\n输出空列表。\nRandomly mutate the different parts from Step 1.\n随机突变（空列表，无变异）。\nCombine the mutated different parts with PromptA, selectively replacing them into PromptA.\n用PromptA作为基础，没有需替换的部分。\n你是TDW搬运智能体。目标是完成运输任务，不要输出解释，只输出下一步动作。",
+        "genome_mode": "prompt_text",
+        "inferred_plan_ids": [
+          "f1",
+          "f4"
+        ]
+      }
+    },
+    {
+      "bin": [
+        2,
+        2
+      ],
+      "plan": [
+        "PromptB和PromptC不同的部分（PromptB独有）：",
+        "如果出现连续停滞，优先尝试可推进任务的交互动作，避免无效往返。",
+        "每一步先检查目标约束，再选最短可执行动作，保持计划连贯。",
+        "随机突变：",
+        "若连续受阻，请优先执行能够推动任务进展的交互操作，减少无意义移动。",
+        "在每一步中，先核查任务目标限制，然后选择最短且可操作的动作，确保任务流程连贯。",
+        "结合变异句替换进PromptA："
+      ],
+      "quality": 0.41825039761036914,
+      "behavior": [
+        0.2857142857142857,
+        0.2
+      ],
+      "info": {
+        "replay_steps": 395.8750000000001,
+        "replay_tokens": 71656.62500000001,
+        "replay_time": 35.85413965678215,
+        "replay_completion": 0.4625,
+        "plan_length": 1,
+        "diversity_score": 1.0,
+        "success_score": 0.4625,
+        "efficiency_score": 0.31500132536789716,
+        "match_info": {
+          "matched": 8,
+          "top_similarity": 0.2,
+          "examples": [
+            {
+              "task_signature": "pf_ep0",
+              "sim": 0.2,
+              "completion": 0.6
+            },
+            {
+              "task_signature": "pf_ep11",
+              "sim": 0.2,
+              "completion": 0.5
+            },
+            {
+              "task_signature": "pf_ep1",
+              "sim": 0.2,
+              "completion": 0.5
+            }
+          ]
+        },
+        "interactivity": 0.0,
+        "planning": 0.2,
+        "prompt_template_text": "PromptB和PromptC不同的部分（PromptB独有）：\n如果出现连续停滞，优先尝试可推进任务的交互动作，避免无效往返。\n每一步先检查目标约束，再选最短可执行动作，保持计划连贯。\n随机突变：\n若连续受阻，请优先执行能够推动任务进展的交互操作，减少无意义移动。\n在每一步中，先核查任务目标限制，然后选择最短且可操作的动作，确保任务流程连贯。\n结合变异句替换进PromptA：",
+        "genome_mode": "prompt_text",
+        "inferred_plan_ids": [
+          "f1"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "episode": 17,
+  "total_steps": 375,
+  "total_tokens": 108060,
+  "total_time": 31.238258113384248,
+  "completion_rate": 0.4,
+  "avg_finish_rate": 0.4,
+  "success": true,
+  "episodes_count": 1,
+  "task_description": "Episode 17 - Transport task (pf_qd)",
+  "task_flavor": "stuff"
+}

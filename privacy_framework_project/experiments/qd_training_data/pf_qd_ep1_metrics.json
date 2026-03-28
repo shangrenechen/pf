@@ -1,0 +1,12 @@
+{
+  "episode": 1,
+  "total_steps": 436,
+  "total_tokens": 59053,
+  "total_time": 36.48823222708702,
+  "completion_rate": 0.4,
+  "avg_finish_rate": 0.4,
+  "success": true,
+  "episodes_count": 1,
+  "task_description": "Episode 1 - Transport task (pf_qd)",
+  "task_flavor": "food"
+}

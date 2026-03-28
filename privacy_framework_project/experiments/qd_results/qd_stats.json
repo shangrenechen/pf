@@ -1,0 +1,35 @@
+{
+  "total_repertoire_size": 1,
+  "behavior_bins": [
+    5,
+    5,
+    5,
+    3
+  ],
+  "behavior_ranges": [
+    [
+      0.5,
+      2.0
+    ],
+    [
+      0.5,
+      2.0
+    ],
+    [
+      0.5,
+      2.0
+    ],
+    [
+      0.0,
+      1.0
+    ]
+  ],
+  "iterations": 500,
+  "baseline_stats": {
+    "avg_steps": 399.65384615384613,
+    "avg_tokens": 74695.34615384616,
+    "avg_time": 28.936733331506066,
+    "success_rate": 0.0
+  },
+  "seed_plans_count": 8
+}

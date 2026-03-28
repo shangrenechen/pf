@@ -1,0 +1,55 @@
+{
+  "task_id": "episode_22",
+  "task_description": "Episode 22 transport task",
+  "decomposition_mode": "stuff_task",
+  "decomposition_timestamp": 0,
+  "total_subtasks": 6,
+  "subtasks": [
+    {
+      "index": 1,
+      "id": "s1",
+      "name": "识别目标物品",
+      "dependencies": []
+    },
+    {
+      "index": 2,
+      "id": "s2",
+      "name": "导航到物品位置",
+      "dependencies": [
+        "s1"
+      ]
+    },
+    {
+      "index": 3,
+      "id": "s3",
+      "name": "抓取物品",
+      "dependencies": [
+        "s2"
+      ]
+    },
+    {
+      "index": 4,
+      "id": "s4",
+      "name": "调整物品方向（如需要）",
+      "dependencies": [
+        "s3"
+      ]
+    },
+    {
+      "index": 5,
+      "id": "s5",
+      "name": "导航到目标位置",
+      "dependencies": [
+        "s4"
+      ]
+    },
+    {
+      "index": 6,
+      "id": "s6",
+      "name": "放置物品",
+      "dependencies": [
+        "s5"
+      ]
+    }
+  ]
+}

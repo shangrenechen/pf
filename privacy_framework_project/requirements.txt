@@ -1,0 +1,27 @@
+# 核心依赖
+loguru>=0.7.0
+networkx>=3.0
+
+# 可选依赖（用于可视化）
+matplotlib>=3.5.0
+
+# 云端API（可选）
+openai>=1.0.0
+anthropic>=0.18.0
+
+# LangChain 集成（可选，如需使用请手动安装）
+# langchain>=0.1.0
+# langchain-openai>=0.0.5
+
+# 本地 NLP 模型（可选）
+spacy>=3.7.0
+# 安装后运行: python -m spacy download zh_core_web_sm
+
+# 差分隐私（学术级，可选）
+diffprivlib>=0.6.0
+# opendp>=0.7.0  # 可选的另一个差分隐私库
+
+# 数据处理
+pydantic>=2.0.0
+pyyaml>=6.0
+python-dotenv>=1.0.0

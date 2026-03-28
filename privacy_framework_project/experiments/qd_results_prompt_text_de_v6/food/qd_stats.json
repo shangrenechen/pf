@@ -1,0 +1,26 @@
+{
+  "total_repertoire_size": 10,
+  "behavior_bins": [
+    10,
+    10
+  ],
+  "behavior_ranges": [
+    [
+      0.0,
+      1.0
+    ],
+    [
+      0.0,
+      1.0
+    ]
+  ],
+  "iterations": 20,
+  "genome_mode": "prompt_text",
+  "seed_templates_count": 50,
+  "baseline_stats": {
+    "avg_steps": 397.375,
+    "avg_tokens": 69589.6875,
+    "avg_time": 31.213807327643035,
+    "success_rate": 0.75
+  }
+}

@@ -1,0 +1,31 @@
+# 框架默认配置
+
+# 隐私评估阈值
+privacy:
+  threshold_low: 0.3
+  threshold_high: 0.7
+  
+# 模型选择配置
+model_selection:
+  complexity_weight: 0.6
+  risk_weight: 0.4
+  local_threshold: 0.4
+  sanitized_threshold: 0.7
+
+# 本地模型配置
+local_models:
+  nlp: "spacy"
+  embedding: "sentence-transformers/all-MiniLM-L6-v2"
+  
+# 云端模型配置
+cloud_models:
+  default: "gpt-4"
+  alternatives:
+    - "claude-3-opus"
+    - "gemini-1.5-pro"
+
+# 执行配置
+execution:
+  max_parallel_tasks: 5
+  timeout: 300
+  retry_attempts: 3

@@ -1,0 +1,41 @@
+{
+  "pf_rule": {
+    "17": {
+      "finish": 0,
+      "total": 10,
+      "completion_rate": 0.0,
+      "steps": 520,
+      "episode_time": 43052.567969322205
+    }
+  },
+  "pf_debug": {
+    "0": {
+      "finish": 6,
+      "total": 10,
+      "completion_rate": 0.6,
+      "steps": 392,
+      "episode_time": 12856.08245897293
+    },
+    "1": {
+      "finish": 5,
+      "total": 10,
+      "completion_rate": 0.5,
+      "steps": 421,
+      "episode_time": 15623.632298469543
+    },
+    "11": {
+      "finish": 4,
+      "total": 10,
+      "completion_rate": 0.4,
+      "steps": 491,
+      "episode_time": 8972.02785730362
+    },
+    "18": {
+      "finish": 4,
+      "total": 10,
+      "completion_rate": 0.4,
+      "steps": 367,
+      "episode_time": 7462.951903104782
+    }
+  }
+}

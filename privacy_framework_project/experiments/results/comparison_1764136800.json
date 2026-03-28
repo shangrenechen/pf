@@ -1,0 +1,69 @@
+{
+  "baseline": {
+    "mode": "baseline",
+    "avg_finish_rate": 0.5,
+    "avg_steps": 500,
+    "total_time": 120.5,
+    "total_tokens": 5000,
+    "episodes": [
+      {
+        "episode_id": 0,
+        "finish": 5,
+        "total": 10,
+        "steps": 500
+      }
+    ],
+    "success": true
+  },
+  "pf_mode": {
+    "mode": "pf",
+    "avg_finish_rate": 0.6,
+    "avg_steps": 450,
+    "total_time": 130.0,
+    "total_tokens": 5500,
+    "episodes": [
+      {
+        "episode_id": 0,
+        "finish": 6,
+        "total": 10,
+        "steps": 450
+      }
+    ],
+    "success": true
+  },
+  "comparison": {
+    "avg_finish_rate": {
+      "name": "任务完成率",
+      "baseline": 0.5,
+      "pf_mode": 0.6,
+      "improvement": 19.999999999999996,
+      "winner": "pf"
+    },
+    "avg_steps": {
+      "name": "平均步数",
+      "baseline": 500,
+      "pf_mode": 450,
+      "improvement": 10.0,
+      "winner": "pf"
+    },
+    "total_time": {
+      "name": "总耗时(秒)",
+      "baseline": 120.5,
+      "pf_mode": 130.0,
+      "improvement": -7.883817427385892,
+      "winner": "baseline"
+    },
+    "total_tokens": {
+      "name": "Token消耗",
+      "baseline": 5000,
+      "pf_mode": 5500,
+      "improvement": -10.0,
+      "winner": "baseline"
+    }
+  },
+  "timestamp": "2025-11-26 14:00:00",
+  "config": {
+    "mode": "simulated",
+    "note": "模拟数据，用于测试框架逻辑"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "episode": 23,
+  "total_steps": 401,
+  "total_tokens": 77706,
+  "total_time": 14.827820665121079,
+  "completion_rate": 0.5,
+  "avg_finish_rate": 0.5,
+  "success": true,
+  "episodes_count": 1,
+  "task_description": "Episode 23 - Transport task (pf_qd)",
+  "task_flavor": "stuff"
+}

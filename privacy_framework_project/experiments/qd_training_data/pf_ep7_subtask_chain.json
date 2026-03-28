@@ -1,0 +1,47 @@
+{
+  "task_id": "episode_7",
+  "task_description": "Episode 7 transport task",
+  "decomposition_mode": "food_task",
+  "decomposition_timestamp": 0,
+  "total_subtasks": 5,
+  "subtasks": [
+    {
+      "index": 1,
+      "id": "f1",
+      "name": "识别目标食物",
+      "dependencies": []
+    },
+    {
+      "index": 2,
+      "id": "f2",
+      "name": "导航到食物位置",
+      "dependencies": [
+        "f1"
+      ]
+    },
+    {
+      "index": 3,
+      "id": "f3",
+      "name": "抓取食物",
+      "dependencies": [
+        "f2"
+      ]
+    },
+    {
+      "index": 4,
+      "id": "f4",
+      "name": "导航到目标位置",
+      "dependencies": [
+        "f3"
+      ]
+    },
+    {
+      "index": 5,
+      "id": "f5",
+      "name": "放置食物",
+      "dependencies": [
+        "f4"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "episode": 3,
+  "total_steps": 428,
+  "total_tokens": 72534,
+  "total_time": 33.84290837073326,
+  "completion_rate": 0.5,
+  "avg_finish_rate": 0.5,
+  "success": true,
+  "episodes_count": 1,
+  "task_description": "Episode 3 - Transport task (pf)",
+  "task_flavor": "food"
+}

@@ -1,0 +1,1634 @@
+{
+  "behavior_bins": [
+    10,
+    10
+  ],
+  "behavior_ranges": [
+    [
+      0.0,
+      1.0
+    ],
+    [
+      0.0,
+      1.0
+    ]
+  ],
+  "repertoire": [
+    {
+      "bin": [
+        4,
+        9
+      ],
+      "plan": [
+        "f1",
+        "f2",
+        "f3",
+        "f4",
+        "f5"
+      ],
+      "quality": 0.4182503976103692,
+      "behavior": [
+        0.4,
+        1.0
+      ],
+      "info": {
+        "replay_steps": 395.875,
+        "replay_tokens": 71656.625,
+        "replay_time": 35.85413965678215,
+        "replay_completion": 0.4625000000000001,
+        "plan_length": 5,
+        "diversity_score": 1.0,
+        "success_score": 0.4625000000000001,
+        "efficiency_score": 0.31500132536789727,
+        "match_info": {
+          "matched": 8,
+          "top_similarity": 1.0,
+          "examples": [
+            {
+              "task_signature": "pf_ep0",
+              "sim": 1.0,
+              "completion": 0.6
+            },
+            {
+              "task_signature": "pf_ep11",
+              "sim": 1.0,
+              "completion": 0.5
+            },
+            {
+              "task_signature": "pf_ep1",
+              "sim": 1.0,
+              "completion": 0.5
+            }
+          ]
+        },
+        "interactivity": 0.4,
+        "planning": 1.0
+      }
+    },
+    {
+      "bin": [
+        4,
+        6
+      ],
+      "plan": [
+        "f1",
+        "f5",
+        "f5",
+        "f1",
+        "f3",
+        "f4",
+        "f2"
+      ],
+      "quality": 0.4182503976103692,
+      "behavior": [
+        0.42857142857142855,
+        0.6
+      ],
+      "info": {
+        "replay_steps": 395.87500000000006,
+        "replay_tokens": 71656.62500000001,
+        "replay_time": 35.85413965678215,
+        "replay_completion": 0.4625000000000001,
+        "plan_length": 7,
+        "diversity_score": 0.7142857142857143,
+        "success_score": 0.4625000000000001,
+        "efficiency_score": 0.31500132536789716,
+        "match_info": {
+          "matched": 8,
+          "top_similarity": 0.42857142857142855,
+          "examples": [
+            {
+              "task_signature": "pf_ep0",
+              "sim": 0.42857142857142855,
+              "completion": 0.6
+            },
+            {
+              "task_signature": "pf_ep11",
+              "sim": 0.42857142857142855,
+              "completion": 0.5
+            },
+            {
+              "task_signature": "pf_ep1",
+              "sim": 0.42857142857142855,
+              "completion": 0.5
+            }
+          ]
+        },
+        "interactivity": 0.42857142857142855,
+        "planning": 0.6
+      }
+    },
+    {
+      "bin": [
+        2,
+        8
+      ],
+      "plan": [
+        "f1",
+        "f2",
+        "f3",
+        "f4"
+      ],
+      "quality": 0.41825039761036914,
+      "behavior": [
+        0.25,
+        0.8
+      ],
+      "info": {
+        "replay_steps": 395.8750000000001,
+        "replay_tokens": 71656.62500000001,
+        "replay_time": 35.85413965678215,
+        "replay_completion": 0.4625,
+        "plan_length": 4,
+        "diversity_score": 1.0,
+        "success_score": 0.4625,
+        "efficiency_score": 0.31500132536789716,
+        "match_info": {
+          "matched": 8,
+          "top_similarity": 0.8,
+          "examples": [
+            {
+              "task_signature": "pf_ep0",
+              "sim": 0.8,
+              "completion": 0.6
+            },
+            {
+              "task_signature": "pf_ep11",
+              "sim": 0.8,
+              "completion": 0.5
+            },
+            {
+              "task_signature": "pf_ep1",
+              "sim": 0.8,
+              "completion": 0.5
+            }
+          ]
+        },
+        "interactivity": 0.25,
+        "planning": 0.8
+      }
+    },
+    {
+      "bin": [
+        5,
+        8
+      ],
+      "plan": [
+        "f1",
+        "f3",
+        "f4",
+        "f5"
+      ],
+      "quality": 0.41825039761036914,
+      "behavior": [
+        0.5,
+        0.8
+      ],
+      "info": {
+        "replay_steps": 395.8750000000001,
+        "replay_tokens": 71656.62500000001,
+        "replay_time": 35.85413965678215,
+        "replay_completion": 0.4625,
+        "plan_length": 4,
+        "diversity_score": 1.0,
+        "success_score": 0.4625,
+        "efficiency_score": 0.31500132536789716,
+        "match_info": {
+          "matched": 8,
+          "top_similarity": 0.8,
+          "examples": [
+            {
+              "task_signature": "pf_ep0",
+              "sim": 0.8,
+              "completion": 0.6
+            },
+            {
+              "task_signature": "pf_ep11",
+              "sim": 0.8,
+              "completion": 0.5
+            },
+            {
+              "task_signature": "pf_ep1",
+              "sim": 0.8,
+              "completion": 0.5
+            }
+          ]
+        },
+        "interactivity": 0.5,
+        "planning": 0.8
+      }
+    },
+    {
+      "bin": [
+        3,
+        6
+      ],
+      "plan": [
+        "f1",
+        "f5",
+        "f1",
+        "f3",
+        "f4",
+        "f2"
+      ],
+      "quality": 0.4182503976103692,
+      "behavior": [
+        0.3333333333333333,
+        0.6
+      ],
+      "info": {
+        "replay_steps": 395.875,
+        "replay_tokens": 71656.625,
+        "replay_time": 35.85413965678215,
+        "replay_completion": 0.4625000000000001,
+        "plan_length": 6,
+        "diversity_score": 0.8333333333333334,
+        "success_score": 0.4625000000000001,
+        "efficiency_score": 0.31500132536789727,
+        "match_info": {
+          "matched": 8,
+          "top_similarity": 0.5,
+          "examples": [
+            {
+              "task_signature": "pf_ep0",
+              "sim": 0.5,
+              "completion": 0.6
+            },
+            {
+              "task_signature": "pf_ep11",
+              "sim": 0.5,
+              "completion": 0.5
+            },
+            {
+              "task_signature": "pf_ep1",
+              "sim": 0.5,
+              "completion": 0.5
+            }
+          ]
+        },
+        "interactivity": 0.3333333333333333,
+        "planning": 0.6
+      }
+    },
+    {
+      "bin": [
+        3,
+        2
+      ],
+      "plan": [
+        "f4",
+        "f3",
+        "f2"
+      ],
+      "quality": 0.41825039761036914,
+      "behavior": [
+        0.3333333333333333,
+        0.2
+      ],
+      "info": {
+        "replay_steps": 395.8750000000001,
+        "replay_tokens": 71656.62500000001,
+        "replay_time": 35.85413965678215,
+        "replay_completion": 0.4625,
+        "plan_length": 3,
+        "diversity_score": 1.0,
+        "success_score": 0.4625,
+        "efficiency_score": 0.31500132536789716,
+        "match_info": {
+          "matched": 8,
+          "top_similarity": 0.2,
+          "examples": [
+            {
+              "task_signature": "pf_ep0",
+              "sim": 0.2,
+              "completion": 0.6
+            },
+            {
+              "task_signature": "pf_ep11",
+              "sim": 0.2,
+              "completion": 0.5
+            },
+            {
+              "task_signature": "pf_ep1",
+              "sim": 0.2,
+              "completion": 0.5
+            }
+          ]
+        },
+        "interactivity": 0.3333333333333333,
+        "planning": 0.2
+      }
+    },
+    {
+      "bin": [
+        5,
+        2
+      ],
+      "plan": [
+        "f4",
+        "f3",
+        "f3",
+        "f2"
+      ],
+      "quality": 0.41825039761036914,
+      "behavior": [
+        0.5,
+        0.2
+      ],
+      "info": {
+        "replay_steps": 395.8750000000001,
+        "replay_tokens": 71656.62500000001,
+        "replay_time": 35.85413965678215,
+        "replay_completion": 0.4625,
+        "plan_length": 4,
+        "diversity_score": 0.75,
+        "success_score": 0.4625,
+        "efficiency_score": 0.31500132536789716,
+        "match_info": {
+          "matched": 8,
+          "top_similarity": 0.2,
+          "examples": [
+            {
+              "task_signature": "pf_ep0",
+              "sim": 0.2,
+              "completion": 0.6
+            },
+            {
+              "task_signature": "pf_ep11",
+              "sim": 0.2,
+              "completion": 0.5
+            },
+            {
+              "task_signature": "pf_ep1",
+              "sim": 0.2,
+              "completion": 0.5
+            }
+          ]
+        },
+        "interactivity": 0.5,
+        "planning": 0.2
+      }
+    },
+    {
+      "bin": [
+        5,
+        6
+      ],
+      "plan": [
+        "f1",
+        "f4",
+        "f3",
+        "f5"
+      ],
+      "quality": 0.41825039761036914,
+      "behavior": [
+        0.5,
+        0.6
+      ],
+      "info": {
+        "replay_steps": 395.875,
+        "replay_tokens": 71656.62500000001,
+        "replay_time": 35.85413965678215,
+        "replay_completion": 0.46249999999999997,
+        "plan_length": 4,
+        "diversity_score": 1.0,
+        "success_score": 0.46249999999999997,
+        "efficiency_score": 0.31500132536789727,
+        "match_info": {
+          "matched": 8,
+          "top_similarity": 0.6,
+          "examples": [
+            {
+              "task_signature": "pf_ep0",
+              "sim": 0.6,
+              "completion": 0.6
+            },
+            {
+              "task_signature": "pf_ep11",
+              "sim": 0.6,
+              "completion": 0.5
+            },
+            {
+              "task_signature": "pf_ep1",
+              "sim": 0.6,
+              "completion": 0.5
+            }
+          ]
+        },
+        "interactivity": 0.5,
+        "planning": 0.6
+      }
+    },
+    {
+      "bin": [
+        5,
+        4
+      ],
+      "plan": [
+        "f4",
+        "f2",
+        "f3",
+        "f3"
+      ],
+      "quality": 0.41825039761036914,
+      "behavior": [
+        0.5,
+        0.4
+      ],
+      "info": {
+        "replay_steps": 395.8750000000001,
+        "replay_tokens": 71656.62500000001,
+        "replay_time": 35.85413965678215,
+        "replay_completion": 0.4625,
+        "plan_length": 4,
+        "diversity_score": 0.75,
+        "success_score": 0.4625,
+        "efficiency_score": 0.31500132536789716,
+        "match_info": {
+          "matched": 8,
+          "top_similarity": 0.4,
+          "examples": [
+            {
+              "task_signature": "pf_ep0",
+              "sim": 0.4,
+              "completion": 0.6
+            },
+            {
+              "task_signature": "pf_ep11",
+              "sim": 0.4,
+              "completion": 0.5
+            },
+            {
+              "task_signature": "pf_ep1",
+              "sim": 0.4,
+              "completion": 0.5
+            }
+          ]
+        },
+        "interactivity": 0.5,
+        "planning": 0.4
+      }
+    },
+    {
+      "bin": [
+        6,
+        4
+      ],
+      "plan": [
+        "f4",
+        "f3",
+        "f5"
+      ],
+      "quality": 0.41825039761036914,
+      "behavior": [
+        0.6666666666666666,
+        0.4
+      ],
+      "info": {
+        "replay_steps": 395.8750000000001,
+        "replay_tokens": 71656.62500000001,
+        "replay_time": 35.85413965678215,
+        "replay_completion": 0.4625,
+        "plan_length": 3,
+        "diversity_score": 1.0,
+        "success_score": 0.4625,
+        "efficiency_score": 0.31500132536789716,
+        "match_info": {
+          "matched": 8,
+          "top_similarity": 0.4,
+          "examples": [
+            {
+              "task_signature": "pf_ep0",
+              "sim": 0.4,
+              "completion": 0.6
+            },
+            {
+              "task_signature": "pf_ep11",
+              "sim": 0.4,
+              "completion": 0.5
+            },
+            {
+              "task_signature": "pf_ep1",
+              "sim": 0.4,
+              "completion": 0.5
+            }
+          ]
+        },
+        "interactivity": 0.6666666666666666,
+        "planning": 0.4
+      }
+    },
+    {
+      "bin": [
+        2,
+        4
+      ],
+      "plan": [
+        "f1",
+        "f5",
+        "f4",
+        "f2"
+      ],
+      "quality": 0.41825039761036914,
+      "behavior": [
+        0.25,
+        0.4
+      ],
+      "info": {
+        "replay_steps": 395.8750000000001,
+        "replay_tokens": 71656.62500000001,
+        "replay_time": 35.85413965678215,
+        "replay_completion": 0.4625,
+        "plan_length": 4,
+        "diversity_score": 1.0,
+        "success_score": 0.4625,
+        "efficiency_score": 0.31500132536789716,
+        "match_info": {
+          "matched": 8,
+          "top_similarity": 0.4,
+          "examples": [
+            {
+              "task_signature": "pf_ep0",
+              "sim": 0.4,
+              "completion": 0.6
+            },
+            {
+              "task_signature": "pf_ep11",
+              "sim": 0.4,
+              "completion": 0.5
+            },
+            {
+              "task_signature": "pf_ep1",
+              "sim": 0.4,
+              "completion": 0.5
+            }
+          ]
+        },
+        "interactivity": 0.25,
+        "planning": 0.4
+      }
+    },
+    {
+      "bin": [
+        2,
+        6
+      ],
+      "plan": [
+        "f1",
+        "f1",
+        "f1",
+        "f2",
+        "f5",
+        "f4",
+        "f3"
+      ],
+      "quality": 0.4182503976103692,
+      "behavior": [
+        0.2857142857142857,
+        0.6
+      ],
+      "info": {
+        "replay_steps": 395.87500000000006,
+        "replay_tokens": 71656.62500000001,
+        "replay_time": 35.85413965678215,
+        "replay_completion": 0.4625000000000001,
+        "plan_length": 7,
+        "diversity_score": 0.7142857142857143,
+        "success_score": 0.4625000000000001,
+        "efficiency_score": 0.31500132536789716,
+        "match_info": {
+          "matched": 8,
+          "top_similarity": 0.42857142857142855,
+          "examples": [
+            {
+              "task_signature": "pf_ep0",
+              "sim": 0.42857142857142855,
+              "completion": 0.6
+            },
+            {
+              "task_signature": "pf_ep11",
+              "sim": 0.42857142857142855,
+              "completion": 0.5
+            },
+            {
+              "task_signature": "pf_ep1",
+              "sim": 0.42857142857142855,
+              "completion": 0.5
+            }
+          ]
+        },
+        "interactivity": 0.2857142857142857,
+        "planning": 0.6
+      }
+    },
+    {
+      "bin": [
+        0,
+        6
+      ],
+      "plan": [
+        "f1",
+        "f2",
+        "f4"
+      ],
+      "quality": 0.41825039761036914,
+      "behavior": [
+        0.0,
+        0.6
+      ],
+      "info": {
+        "replay_steps": 395.875,
+        "replay_tokens": 71656.62500000001,
+        "replay_time": 35.85413965678215,
+        "replay_completion": 0.46249999999999997,
+        "plan_length": 3,
+        "diversity_score": 1.0,
+        "success_score": 0.46249999999999997,
+        "efficiency_score": 0.31500132536789727,
+        "match_info": {
+          "matched": 8,
+          "top_similarity": 0.6,
+          "examples": [
+            {
+              "task_signature": "pf_ep0",
+              "sim": 0.6,
+              "completion": 0.6
+            },
+            {
+              "task_signature": "pf_ep11",
+              "sim": 0.6,
+              "completion": 0.5
+            },
+            {
+              "task_signature": "pf_ep1",
+              "sim": 0.6,
+              "completion": 0.5
+            }
+          ]
+        },
+        "interactivity": 0.0,
+        "planning": 0.6
+      }
+    },
+    {
+      "bin": [
+        0,
+        4
+      ],
+      "plan": [
+        "f2",
+        "f4"
+      ],
+      "quality": 0.41825039761036914,
+      "behavior": [
+        0.0,
+        0.4
+      ],
+      "info": {
+        "replay_steps": 395.8750000000001,
+        "replay_tokens": 71656.62500000001,
+        "replay_time": 35.85413965678215,
+        "replay_completion": 0.4625,
+        "plan_length": 2,
+        "diversity_score": 1.0,
+        "success_score": 0.4625,
+        "efficiency_score": 0.31500132536789716,
+        "match_info": {
+          "matched": 8,
+          "top_similarity": 0.4,
+          "examples": [
+            {
+              "task_signature": "pf_ep0",
+              "sim": 0.4,
+              "completion": 0.6
+            },
+            {
+              "task_signature": "pf_ep11",
+              "sim": 0.4,
+              "completion": 0.5
+            },
+            {
+              "task_signature": "pf_ep1",
+              "sim": 0.4,
+              "completion": 0.5
+            }
+          ]
+        },
+        "interactivity": 0.0,
+        "planning": 0.4
+      }
+    },
+    {
+      "bin": [
+        0,
+        2
+      ],
+      "plan": [
+        "f4",
+        "f2"
+      ],
+      "quality": 0.41825039761036914,
+      "behavior": [
+        0.0,
+        0.2
+      ],
+      "info": {
+        "replay_steps": 395.8750000000001,
+        "replay_tokens": 71656.62500000001,
+        "replay_time": 35.85413965678215,
+        "replay_completion": 0.4625,
+        "plan_length": 2,
+        "diversity_score": 1.0,
+        "success_score": 0.4625,
+        "efficiency_score": 0.31500132536789716,
+        "match_info": {
+          "matched": 8,
+          "top_similarity": 0.2,
+          "examples": [
+            {
+              "task_signature": "pf_ep0",
+              "sim": 0.2,
+              "completion": 0.6
+            },
+            {
+              "task_signature": "pf_ep11",
+              "sim": 0.2,
+              "completion": 0.5
+            },
+            {
+              "task_signature": "pf_ep1",
+              "sim": 0.2,
+              "completion": 0.5
+            }
+          ]
+        },
+        "interactivity": 0.0,
+        "planning": 0.2
+      }
+    },
+    {
+      "bin": [
+        4,
+        8
+      ],
+      "plan": [
+        "f1",
+        "f5",
+        "f5",
+        "f2",
+        "f3",
+        "f4",
+        "f1"
+      ],
+      "quality": 0.41825039761036925,
+      "behavior": [
+        0.42857142857142855,
+        0.8
+      ],
+      "info": {
+        "replay_steps": 395.87500000000006,
+        "replay_tokens": 71656.625,
+        "replay_time": 35.85413965678215,
+        "replay_completion": 0.46250000000000013,
+        "plan_length": 7,
+        "diversity_score": 0.7142857142857143,
+        "success_score": 0.46250000000000013,
+        "efficiency_score": 0.31500132536789727,
+        "match_info": {
+          "matched": 8,
+          "top_similarity": 0.5714285714285714,
+          "examples": [
+            {
+              "task_signature": "pf_ep0",
+              "sim": 0.5714285714285714,
+              "completion": 0.6
+            },
+            {
+              "task_signature": "pf_ep11",
+              "sim": 0.5714285714285714,
+              "completion": 0.5
+            },
+            {
+              "task_signature": "pf_ep1",
+              "sim": 0.5714285714285714,
+              "completion": 0.5
+            }
+          ]
+        },
+        "interactivity": 0.42857142857142855,
+        "planning": 0.8
+      }
+    },
+    {
+      "bin": [
+        3,
+        4
+      ],
+      "plan": [
+        "f4",
+        "f2",
+        "f3"
+      ],
+      "quality": 0.41825039761036914,
+      "behavior": [
+        0.3333333333333333,
+        0.4
+      ],
+      "info": {
+        "replay_steps": 395.8750000000001,
+        "replay_tokens": 71656.62500000001,
+        "replay_time": 35.85413965678215,
+        "replay_completion": 0.4625,
+        "plan_length": 3,
+        "diversity_score": 1.0,
+        "success_score": 0.4625,
+        "efficiency_score": 0.31500132536789716,
+        "match_info": {
+          "matched": 8,
+          "top_similarity": 0.4,
+          "examples": [
+            {
+              "task_signature": "pf_ep0",
+              "sim": 0.4,
+              "completion": 0.6
+            },
+            {
+              "task_signature": "pf_ep11",
+              "sim": 0.4,
+              "completion": 0.5
+            },
+            {
+              "task_signature": "pf_ep1",
+              "sim": 0.4,
+              "completion": 0.5
+            }
+          ]
+        },
+        "interactivity": 0.3333333333333333,
+        "planning": 0.4
+      }
+    },
+    {
+      "bin": [
+        3,
+        9
+      ],
+      "plan": [
+        "f1",
+        "f1",
+        "f2",
+        "f3",
+        "f4",
+        "f5"
+      ],
+      "quality": 0.4182503976103692,
+      "behavior": [
+        0.3333333333333333,
+        1.0
+      ],
+      "info": {
+        "replay_steps": 395.87500000000006,
+        "replay_tokens": 71656.62500000001,
+        "replay_time": 35.85413965678215,
+        "replay_completion": 0.4625000000000001,
+        "plan_length": 6,
+        "diversity_score": 0.8333333333333334,
+        "success_score": 0.4625000000000001,
+        "efficiency_score": 0.31500132536789716,
+        "match_info": {
+          "matched": 8,
+          "top_similarity": 0.8333333333333334,
+          "examples": [
+            {
+              "task_signature": "pf_ep0",
+              "sim": 0.8333333333333334,
+              "completion": 0.6
+            },
+            {
+              "task_signature": "pf_ep11",
+              "sim": 0.8333333333333334,
+              "completion": 0.5
+            },
+            {
+              "task_signature": "pf_ep1",
+              "sim": 0.8333333333333334,
+              "completion": 0.5
+            }
+          ]
+        },
+        "interactivity": 0.3333333333333333,
+        "planning": 1.0
+      }
+    },
+    {
+      "bin": [
+        6,
+        6
+      ],
+      "plan": [
+        "f1",
+        "f3",
+        "f5"
+      ],
+      "quality": 0.41825039761036914,
+      "behavior": [
+        0.6666666666666666,
+        0.6
+      ],
+      "info": {
+        "replay_steps": 395.875,
+        "replay_tokens": 71656.62500000001,
+        "replay_time": 35.85413965678215,
+        "replay_completion": 0.46249999999999997,
+        "plan_length": 3,
+        "diversity_score": 1.0,
+        "success_score": 0.46249999999999997,
+        "efficiency_score": 0.31500132536789727,
+        "match_info": {
+          "matched": 8,
+          "top_similarity": 0.6,
+          "examples": [
+            {
+              "task_signature": "pf_ep0",
+              "sim": 0.6,
+              "completion": 0.6
+            },
+            {
+              "task_signature": "pf_ep11",
+              "sim": 0.6,
+              "completion": 0.5
+            },
+            {
+              "task_signature": "pf_ep1",
+              "sim": 0.6,
+              "completion": 0.5
+            }
+          ]
+        },
+        "interactivity": 0.6666666666666666,
+        "planning": 0.6
+      }
+    },
+    {
+      "bin": [
+        4,
+        4
+      ],
+      "plan": [
+        "f1",
+        "f5",
+        "f4",
+        "f3",
+        "f2"
+      ],
+      "quality": 0.41825039761036914,
+      "behavior": [
+        0.4,
+        0.4
+      ],
+      "info": {
+        "replay_steps": 395.8750000000001,
+        "replay_tokens": 71656.62500000001,
+        "replay_time": 35.85413965678215,
+        "replay_completion": 0.4625,
+        "plan_length": 5,
+        "diversity_score": 1.0,
+        "success_score": 0.4625,
+        "efficiency_score": 0.31500132536789716,
+        "match_info": {
+          "matched": 8,
+          "top_similarity": 0.4,
+          "examples": [
+            {
+              "task_signature": "pf_ep0",
+              "sim": 0.4,
+              "completion": 0.6
+            },
+            {
+              "task_signature": "pf_ep11",
+              "sim": 0.4,
+              "completion": 0.5
+            },
+            {
+              "task_signature": "pf_ep1",
+              "sim": 0.4,
+              "completion": 0.5
+            }
+          ]
+        },
+        "interactivity": 0.4,
+        "planning": 0.4
+      }
+    },
+    {
+      "bin": [
+        7,
+        4
+      ],
+      "plan": [
+        "f5",
+        "f4",
+        "f3",
+        "f5"
+      ],
+      "quality": 0.41825039761036914,
+      "behavior": [
+        0.75,
+        0.4
+      ],
+      "info": {
+        "replay_steps": 395.8750000000001,
+        "replay_tokens": 71656.62500000001,
+        "replay_time": 35.85413965678215,
+        "replay_completion": 0.4625,
+        "plan_length": 4,
+        "diversity_score": 0.75,
+        "success_score": 0.4625,
+        "efficiency_score": 0.31500132536789716,
+        "match_info": {
+          "matched": 8,
+          "top_similarity": 0.4,
+          "examples": [
+            {
+              "task_signature": "pf_ep0",
+              "sim": 0.4,
+              "completion": 0.6
+            },
+            {
+              "task_signature": "pf_ep11",
+              "sim": 0.4,
+              "completion": 0.5
+            },
+            {
+              "task_signature": "pf_ep1",
+              "sim": 0.4,
+              "completion": 0.5
+            }
+          ]
+        },
+        "interactivity": 0.75,
+        "planning": 0.4
+      }
+    },
+    {
+      "bin": [
+        2,
+        9
+      ],
+      "plan": [
+        "f1",
+        "f1",
+        "f1",
+        "f2",
+        "f3",
+        "f4",
+        "f5"
+      ],
+      "quality": 0.41825039761036914,
+      "behavior": [
+        0.2857142857142857,
+        1.0
+      ],
+      "info": {
+        "replay_steps": 395.875,
+        "replay_tokens": 71656.625,
+        "replay_time": 35.85413965678215,
+        "replay_completion": 0.46249999999999997,
+        "plan_length": 7,
+        "diversity_score": 0.7142857142857143,
+        "success_score": 0.46249999999999997,
+        "efficiency_score": 0.31500132536789727,
+        "match_info": {
+          "matched": 8,
+          "top_similarity": 0.7142857142857143,
+          "examples": [
+            {
+              "task_signature": "pf_ep0",
+              "sim": 0.7142857142857143,
+              "completion": 0.6
+            },
+            {
+              "task_signature": "pf_ep11",
+              "sim": 0.7142857142857143,
+              "completion": 0.5
+            },
+            {
+              "task_signature": "pf_ep1",
+              "sim": 0.7142857142857143,
+              "completion": 0.5
+            }
+          ]
+        },
+        "interactivity": 0.2857142857142857,
+        "planning": 1.0
+      }
+    },
+    {
+      "bin": [
+        1,
+        8
+      ],
+      "plan": [
+        "f1",
+        "f1",
+        "f1",
+        "f2",
+        "f4",
+        "f5"
+      ],
+      "quality": 0.41825039761036914,
+      "behavior": [
+        0.16666666666666666,
+        0.8
+      ],
+      "info": {
+        "replay_steps": 395.87499999999994,
+        "replay_tokens": 71656.625,
+        "replay_time": 35.85413965678215,
+        "replay_completion": 0.46249999999999997,
+        "plan_length": 6,
+        "diversity_score": 0.6666666666666666,
+        "success_score": 0.46249999999999997,
+        "efficiency_score": 0.31500132536789727,
+        "match_info": {
+          "matched": 8,
+          "top_similarity": 0.6666666666666666,
+          "examples": [
+            {
+              "task_signature": "pf_ep0",
+              "sim": 0.6666666666666666,
+              "completion": 0.6
+            },
+            {
+              "task_signature": "pf_ep11",
+              "sim": 0.6666666666666666,
+              "completion": 0.5
+            },
+            {
+              "task_signature": "pf_ep1",
+              "sim": 0.6666666666666666,
+              "completion": 0.5
+            }
+          ]
+        },
+        "interactivity": 0.16666666666666666,
+        "planning": 0.8
+      }
+    },
+    {
+      "bin": [
+        6,
+        2
+      ],
+      "plan": [
+        "f4",
+        "f3",
+        "f3"
+      ],
+      "quality": 0.41825039761036914,
+      "behavior": [
+        0.6666666666666666,
+        0.2
+      ],
+      "info": {
+        "replay_steps": 395.8750000000001,
+        "replay_tokens": 71656.62500000001,
+        "replay_time": 35.85413965678215,
+        "replay_completion": 0.4625,
+        "plan_length": 3,
+        "diversity_score": 0.6666666666666666,
+        "success_score": 0.4625,
+        "efficiency_score": 0.31500132536789716,
+        "match_info": {
+          "matched": 8,
+          "top_similarity": 0.2,
+          "examples": [
+            {
+              "task_signature": "pf_ep0",
+              "sim": 0.2,
+              "completion": 0.6
+            },
+            {
+              "task_signature": "pf_ep11",
+              "sim": 0.2,
+              "completion": 0.5
+            },
+            {
+              "task_signature": "pf_ep1",
+              "sim": 0.2,
+              "completion": 0.5
+            }
+          ]
+        },
+        "interactivity": 0.6666666666666666,
+        "planning": 0.2
+      }
+    },
+    {
+      "bin": [
+        2,
+        2
+      ],
+      "plan": [
+        "f4",
+        "f3",
+        "f2",
+        "f2"
+      ],
+      "quality": 0.41825039761036914,
+      "behavior": [
+        0.25,
+        0.2
+      ],
+      "info": {
+        "replay_steps": 395.8750000000001,
+        "replay_tokens": 71656.62500000001,
+        "replay_time": 35.85413965678215,
+        "replay_completion": 0.4625,
+        "plan_length": 4,
+        "diversity_score": 0.75,
+        "success_score": 0.4625,
+        "efficiency_score": 0.31500132536789716,
+        "match_info": {
+          "matched": 8,
+          "top_similarity": 0.2,
+          "examples": [
+            {
+              "task_signature": "pf_ep0",
+              "sim": 0.2,
+              "completion": 0.6
+            },
+            {
+              "task_signature": "pf_ep11",
+              "sim": 0.2,
+              "completion": 0.5
+            },
+            {
+              "task_signature": "pf_ep1",
+              "sim": 0.2,
+              "completion": 0.5
+            }
+          ]
+        },
+        "interactivity": 0.25,
+        "planning": 0.2
+      }
+    },
+    {
+      "bin": [
+        3,
+        8
+      ],
+      "plan": [
+        "f1",
+        "f5",
+        "f5",
+        "f2",
+        "f3",
+        "f4",
+        "f1",
+        "f4"
+      ],
+      "quality": 0.4182503976103692,
+      "behavior": [
+        0.375,
+        0.8
+      ],
+      "info": {
+        "replay_steps": 395.875,
+        "replay_tokens": 71656.625,
+        "replay_time": 35.85413965678215,
+        "replay_completion": 0.4625000000000001,
+        "plan_length": 8,
+        "diversity_score": 0.625,
+        "success_score": 0.4625000000000001,
+        "efficiency_score": 0.31500132536789727,
+        "match_info": {
+          "matched": 8,
+          "top_similarity": 0.5,
+          "examples": [
+            {
+              "task_signature": "pf_ep0",
+              "sim": 0.5,
+              "completion": 0.6
+            },
+            {
+              "task_signature": "pf_ep11",
+              "sim": 0.5,
+              "completion": 0.5
+            },
+            {
+              "task_signature": "pf_ep1",
+              "sim": 0.5,
+              "completion": 0.5
+            }
+          ]
+        },
+        "interactivity": 0.375,
+        "planning": 0.8
+      }
+    },
+    {
+      "bin": [
+        8,
+        6
+      ],
+      "plan": [
+        "f3",
+        "f5",
+        "f4",
+        "f3",
+        "f5"
+      ],
+      "quality": 0.41825039761036914,
+      "behavior": [
+        0.8,
+        0.6
+      ],
+      "info": {
+        "replay_steps": 395.875,
+        "replay_tokens": 71656.62500000001,
+        "replay_time": 35.85413965678215,
+        "replay_completion": 0.46249999999999997,
+        "plan_length": 5,
+        "diversity_score": 0.6,
+        "success_score": 0.46249999999999997,
+        "efficiency_score": 0.31500132536789727,
+        "match_info": {
+          "matched": 8,
+          "top_similarity": 0.6,
+          "examples": [
+            {
+              "task_signature": "pf_ep0",
+              "sim": 0.6,
+              "completion": 0.6
+            },
+            {
+              "task_signature": "pf_ep11",
+              "sim": 0.6,
+              "completion": 0.5
+            },
+            {
+              "task_signature": "pf_ep1",
+              "sim": 0.6,
+              "completion": 0.5
+            }
+          ]
+        },
+        "interactivity": 0.8,
+        "planning": 0.6
+      }
+    },
+    {
+      "bin": [
+        8,
+        4
+      ],
+      "plan": [
+        "f5",
+        "f4",
+        "f3",
+        "f5",
+        "f5"
+      ],
+      "quality": 0.41825039761036914,
+      "behavior": [
+        0.8,
+        0.4
+      ],
+      "info": {
+        "replay_steps": 395.8750000000001,
+        "replay_tokens": 71656.62500000001,
+        "replay_time": 35.85413965678215,
+        "replay_completion": 0.4625,
+        "plan_length": 5,
+        "diversity_score": 0.6,
+        "success_score": 0.4625,
+        "efficiency_score": 0.31500132536789716,
+        "match_info": {
+          "matched": 8,
+          "top_similarity": 0.4,
+          "examples": [
+            {
+              "task_signature": "pf_ep0",
+              "sim": 0.4,
+              "completion": 0.6
+            },
+            {
+              "task_signature": "pf_ep11",
+              "sim": 0.4,
+              "completion": 0.5
+            },
+            {
+              "task_signature": "pf_ep1",
+              "sim": 0.4,
+              "completion": 0.5
+            }
+          ]
+        },
+        "interactivity": 0.8,
+        "planning": 0.4
+      }
+    },
+    {
+      "bin": [
+        1,
+        6
+      ],
+      "plan": [
+        "f1",
+        "f1",
+        "f1",
+        "f2",
+        "f5",
+        "f4"
+      ],
+      "quality": 0.4182503976103692,
+      "behavior": [
+        0.16666666666666666,
+        0.6
+      ],
+      "info": {
+        "replay_steps": 395.875,
+        "replay_tokens": 71656.625,
+        "replay_time": 35.85413965678215,
+        "replay_completion": 0.4625000000000001,
+        "plan_length": 6,
+        "diversity_score": 0.6666666666666666,
+        "success_score": 0.4625000000000001,
+        "efficiency_score": 0.31500132536789727,
+        "match_info": {
+          "matched": 8,
+          "top_similarity": 0.5,
+          "examples": [
+            {
+              "task_signature": "pf_ep0",
+              "sim": 0.5,
+              "completion": 0.6
+            },
+            {
+              "task_signature": "pf_ep11",
+              "sim": 0.5,
+              "completion": 0.5
+            },
+            {
+              "task_signature": "pf_ep1",
+              "sim": 0.5,
+              "completion": 0.5
+            }
+          ]
+        },
+        "interactivity": 0.16666666666666666,
+        "planning": 0.6
+      }
+    },
+    {
+      "bin": [
+        8,
+        2
+      ],
+      "plan": [
+        "f5",
+        "f5",
+        "f4",
+        "f3",
+        "f3"
+      ],
+      "quality": 0.41825039761036914,
+      "behavior": [
+        0.8,
+        0.2
+      ],
+      "info": {
+        "replay_steps": 395.8750000000001,
+        "replay_tokens": 71656.62500000001,
+        "replay_time": 35.85413965678215,
+        "replay_completion": 0.4625,
+        "plan_length": 5,
+        "diversity_score": 0.6,
+        "success_score": 0.4625,
+        "efficiency_score": 0.31500132536789716,
+        "match_info": {
+          "matched": 8,
+          "top_similarity": 0.2,
+          "examples": [
+            {
+              "task_signature": "pf_ep0",
+              "sim": 0.2,
+              "completion": 0.6
+            },
+            {
+              "task_signature": "pf_ep11",
+              "sim": 0.2,
+              "completion": 0.5
+            },
+            {
+              "task_signature": "pf_ep1",
+              "sim": 0.2,
+              "completion": 0.5
+            }
+          ]
+        },
+        "interactivity": 0.8,
+        "planning": 0.2
+      }
+    },
+    {
+      "bin": [
+        9,
+        4
+      ],
+      "plan": [
+        "f5",
+        "f3",
+        "f5"
+      ],
+      "quality": 0.41825039761036914,
+      "behavior": [
+        1.0,
+        0.4
+      ],
+      "info": {
+        "replay_steps": 395.8750000000001,
+        "replay_tokens": 71656.62500000001,
+        "replay_time": 35.85413965678215,
+        "replay_completion": 0.4625,
+        "plan_length": 3,
+        "diversity_score": 0.6666666666666666,
+        "success_score": 0.4625,
+        "efficiency_score": 0.31500132536789716,
+        "match_info": {
+          "matched": 8,
+          "top_similarity": 0.4,
+          "examples": [
+            {
+              "task_signature": "pf_ep0",
+              "sim": 0.4,
+              "completion": 0.6
+            },
+            {
+              "task_signature": "pf_ep11",
+              "sim": 0.4,
+              "completion": 0.5
+            },
+            {
+              "task_signature": "pf_ep1",
+              "sim": 0.4,
+              "completion": 0.5
+            }
+          ]
+        },
+        "interactivity": 1.0,
+        "planning": 0.4
+      }
+    },
+    {
+      "bin": [
+        9,
+        2
+      ],
+      "plan": [
+        "f3",
+        "f3"
+      ],
+      "quality": 0.41825039761036914,
+      "behavior": [
+        1.0,
+        0.2
+      ],
+      "info": {
+        "replay_steps": 395.8750000000001,
+        "replay_tokens": 71656.62500000001,
+        "replay_time": 35.85413965678215,
+        "replay_completion": 0.4625,
+        "plan_length": 2,
+        "diversity_score": 0.5,
+        "success_score": 0.4625,
+        "efficiency_score": 0.31500132536789716,
+        "match_info": {
+          "matched": 8,
+          "top_similarity": 0.2,
+          "examples": [
+            {
+              "task_signature": "pf_ep0",
+              "sim": 0.2,
+              "completion": 0.6
+            },
+            {
+              "task_signature": "pf_ep11",
+              "sim": 0.2,
+              "completion": 0.5
+            },
+            {
+              "task_signature": "pf_ep1",
+              "sim": 0.2,
+              "completion": 0.5
+            }
+          ]
+        },
+        "interactivity": 1.0,
+        "planning": 0.2
+      }
+    }
+  ]
+}
